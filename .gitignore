@@ -1,0 +1,19 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- 虚拟环境 ----
+.venv/
+
+# ---- 配置与密钥（绝不提交）----
+.env
+
+# ---- 运行产物 ----
+output/
+logs/
+
+# ---- IDE ----
+.idea/
+.vscode/

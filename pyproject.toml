@@ -1,0 +1,18 @@
+[project]
+name = "shopkeeper-brain"
+version = "0.1.0"
+description = "掌柜智库 · 我的重建版（跟着课程一章一章实现）"
+readme = "README.md"
+requires-python = ">=3.12"
+
+# 骨架阶段只需要这 4 个依赖，后面每章用到什么再加什么。
+# 版本号和课程/作者保持一致，这样能直接复用 uv 的全局缓存，装起来是秒级。
+dependencies = [
+    "langgraph==1.2.5",        # 工作流编排：StateGraph / START / END
+    "python-dotenv==1.2.2",    # 读 .env 配置
+    "loguru==0.7.3",           # 日志（作者用它，我们也用）
+    "grandalf==0.8",           # 让 kb_import_app.get_graph().print_ascii() 能画流程图
+]
+
+[tool.uv]
+# 不设 cache-dir，直接用全局的 UV_CACHE_DIR（你已经在 D:\uv-cache）
