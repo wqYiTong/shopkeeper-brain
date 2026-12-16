@@ -177,38 +177,3 @@ cd /home/ubuntu/code/milvus && docker compose up -d
 # 等 Milvus 就绪
 docker inspect --format "{{.State.Health.Status}}" milvus-standalone
 ```
-
-### 验证骨架
-
-```powershell
-.venv\Scripts\python.exe -m test.test_01_import_main_graph
-```
-
-预期：三种输入各走一遍，PRINT 出各自的节点路线 + 一张 ASCII 流程图。
-
----
-
-## 开发状态
-
-| 模块 | 状态 |
-|---|---|
-| 项目骨架（状态定义 + 主图 + 7 个节点空壳）
-| `node_entry` 入口节点 
-| `node_pdf_to_md` PDF 转 Markdown 
-| `node_md_img` 图片处理 
-| `node_document_split` 文档切片 
-| `node_item_name_recognition` 主体识别 
-| `node_bge_embedding` 向量化 
-| `node_import_milvus` 写入向量库 
-| 检索流水线（7 个节点） 
-| Web 服务（导入 / 问答接口） 
-
----
-
-## 命名约定
-| ⏳ 待实现 |
-- 节点文件：`node_<做什么>.py`，函数名与文件名一致
-- 节点内部按 `step_1 / step_2 / ...` 拆分，每步用 `@step_log` 包住，日志里能看到每步耗时
-- 状态字段：谁写谁读都写在 `state.py` 的注释里
-
----
