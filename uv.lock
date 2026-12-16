@@ -823,6 +823,7 @@ dependencies = [
     { name = "langgraph" },
     { name = "loguru" },
     { name = "python-dotenv" },
+    { name = "requests" },
 ]
 
 [package.metadata]
@@ -832,6 +833,7 @@ requires-dist = [
     { name = "langgraph", specifier = "==1.2.5" },
     { name = "loguru", specifier = "==0.7.3" },
     { name = "python-dotenv", specifier = "==1.2.2" },
+    { name = "requests", specifier = ">=2.34.2" },
 ]
 
 [[package]]

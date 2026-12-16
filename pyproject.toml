@@ -13,6 +13,7 @@ dependencies = [
     "loguru==0.7.3",           # 日志（作者用它，我们也用）
     "grandalf==0.8",           # 让 kb_import_app.get_graph().print_ascii() 能画流程图
     "fastapi>=0.168.1",
+    "requests>=2.34.2",
 ]
 
 [tool.uv]
