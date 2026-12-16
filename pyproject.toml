@@ -20,6 +20,8 @@ dependencies = [
     "pymilvus>=3.0.5",
     "flagembedding>=1.4.2",
     "pymilvus-model>=0.3.4",
+    "uvicorn>=0.57.0",
+    "python-multipart>=0.0.34",
 ]
 
 [tool.uv]
