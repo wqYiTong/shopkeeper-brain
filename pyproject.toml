@@ -19,6 +19,7 @@ dependencies = [
     "langchain-text-splitters>=1.2.0",
     "pymilvus>=3.0.5",
     "flagembedding>=1.4.2",
+    "pymilvus-model>=0.3.4",
 ]
 
 [tool.uv]
