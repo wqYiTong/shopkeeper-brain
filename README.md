@@ -192,27 +192,23 @@ docker inspect --format "{{.State.Health.Status}}" milvus-standalone
 
 | 模块 | 状态 |
 |---|---|
-| 项目骨架（状态定义 + 主图 + 7 个节点空壳） | ✅ 完成 |
-| `node_entry` 入口节点 | ⏳ 进行中 |
-| `node_pdf_to_md` PDF 转 Markdown | ⏳ 待实现 |
-| `node_md_img` 图片处理 | ⏳ 待实现 |
-| `node_document_split` 文档切片 | ⏳ 待实现 |
-| `node_item_name_recognition` 主体识别 | ⏳ 待实现 |
-| `node_bge_embedding` 向量化 | ⏳ 待实现 |
-| `node_import_milvus` 写入向量库 | ⏳ 待实现 |
-| 检索流水线（7 个节点） | ⏳ 待实现 |
-| Web 服务（导入 / 问答接口） | ⏳ 待实现 |
+| 项目骨架（状态定义 + 主图 + 7 个节点空壳）
+| `node_entry` 入口节点 
+| `node_pdf_to_md` PDF 转 Markdown 
+| `node_md_img` 图片处理 
+| `node_document_split` 文档切片 
+| `node_item_name_recognition` 主体识别 
+| `node_bge_embedding` 向量化 
+| `node_import_milvus` 写入向量库 
+| 检索流水线（7 个节点） 
+| Web 服务（导入 / 问答接口） 
 
 ---
 
 ## 命名约定
-
+| ⏳ 待实现 |
 - 节点文件：`node_<做什么>.py`，函数名与文件名一致
 - 节点内部按 `step_1 / step_2 / ...` 拆分，每步用 `@step_log` 包住，日志里能看到每步耗时
 - 状态字段：谁写谁读都写在 `state.py` 的注释里
 
 ---
-
-## 参考
-
-本项目在课程实践的基础上重建，实现思路参考「掌柜智库」教学项目。
