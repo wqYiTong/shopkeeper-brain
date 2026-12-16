@@ -14,6 +14,11 @@ dependencies = [
     "grandalf==0.8",           # 让 kb_import_app.get_graph().print_ascii() 能画流程图
     "fastapi>=0.168.1",
     "requests>=2.34.2",
+    "minio>=7.2.20",
+    "langchain-openai>=1.8.10",
+    "langchain-text-splitters>=1.2.0",
+    "pymilvus>=3.0.5",
+    "flagembedding>=1.4.2",
 ]
 
 [tool.uv]
